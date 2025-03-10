@@ -7,7 +7,7 @@
 
 **번역**: [[JAVA] Google Java Style Guide 요약 번역](https://velog.io/@ozragwort/rule-Google-Java-Style-Guide-%EC%9A%94%EC%95%BD-%EB%B2%88%EC%97%AD#71-%ED%8F%AC%EB%A7%B7%ED%8C%85-formatting)
 
--# 번역 포스트와 원문이 동일한 버전인지는 확인되지 않았습니다.
+<sub>번역 포스트와 원문이 동일한 버전인지는 확인되지 않았습니다.</sub>
 
 ## 원문의 코드 스타일과 다른 규칙
 아직 없습니다.
