@@ -39,7 +39,8 @@ sudo service ssh status
 매번 부팅 할 때 마다 자동으로 실행
 
 ```sh
-sudo systemctl enable ssh```
+sudo systemctl enable ssh
+```
 
 
 ✅ 2. WSL IP 주소 확인
@@ -63,12 +64,15 @@ hostname -I
 ![image](https://github.com/user-attachments/assets/b4a84a6d-4a27-47c9-a1f8-c350870c75b4)
 
 2️⃣ Connection -> Open Settings
+
 ![image](https://github.com/user-attachments/assets/52f5e6d1-15e8-48c8-b871-77377e13c0a3)
 
 3️⃣ 왼쪽 위 + 버튼 (add) 
+
 ![image](https://github.com/user-attachments/assets/a2d804dc-30e8-4cd1-b5e9-fe07a38293b7)
 
 4️⃣ SSH 호스트 설정
+
 ![image](https://github.com/user-attachments/assets/9fe08330-ffb5-4258-9d6d-1aa7ef7ff1f9)
 
 * Host에 위에서 hostname -I로 파악한 wsl의 ip주소와 포트(기본 22) 입력
@@ -77,7 +81,9 @@ hostname -I
 * password 입력 후 OK
 
 5️⃣ Check Connection and Continue
+
 ![image](https://github.com/user-attachments/assets/f46f28bc-4510-4c0c-8ec8-2c2304a3e9ee)
 
 6️⃣ git clone한 레포지토리를 Project Directory로 선택 후 Start IDE and Connect
+
 ![image](https://github.com/user-attachments/assets/3b887e8d-8ef7-4829-b0b9-21966884050d)
