@@ -3,10 +3,13 @@
 ✅ 1. WSL에서 SSH 서버 실행
 
 1️⃣ WSL에 SSH 서버 설치 (한 번만 실행)
+
 ```sh
 sudo apt update && sudo apt install openssh-server -y
 ```
+
 2️⃣ SSH 설정 파일 수정
+
 * vscode로 편집
 ```sh
 code /etc/ssh/sshd_config
@@ -44,6 +47,7 @@ sudo systemctl enable ssh
 
 
 ✅ 2. WSL IP 주소 확인
+
 WSL 접속 후 아래 명령어 실행
 ```sh
 hostname -I
@@ -57,6 +61,7 @@ hostname -I
 위 IP주소가 WSL의 로컬 IP주소입니다.
 
 ✅ 3. Windows Intellij에서 ssh로 접속
+
 1️⃣ Intellij 메인 프로젝트 화면에서 좌측 Remote Development에서 SSH 선택 -> New Project 혹은 Connect to Host
 
 (프로젝트가 이미 열린 상태에서 이 화면을 띄우려면 File -> Close Project로 갈 수 있음)
