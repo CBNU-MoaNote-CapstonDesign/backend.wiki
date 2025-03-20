@@ -80,4 +80,4 @@ hostname -I
 ![image](https://github.com/user-attachments/assets/f46f28bc-4510-4c0c-8ec8-2c2304a3e9ee)
 
 6️⃣ git clone한 레포지토리를 Project Directory로 선택 후 Start IDE and Connect
-![image](https://github.com/user-attachments/assets/57dc9bea-c6d0-4699-b43f-93e7961f624b)
+![image](https://github.com/user-attachments/assets/3b887e8d-8ef7-4829-b0b9-21966884050d)
