@@ -19,7 +19,7 @@
 > 
 > 어캐 하는지 모르겠다면 구글에 검색해보면 아주 잘 나옴
 > 
-1. application.properties에 데이터 베이스 연결하기
+2. application.properties에 데이터 베이스 연결하기
 
 ```bash
 # 백엔드 앱 기본 설정
@@ -38,7 +38,7 @@ spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
 spring.jpa.show-sql=true
 ```
 
-1. pom.xml에 JPA, Spring Security, thymleaf 의존성 설치하기
+3. pom.xml에 JPA, Spring Security, thymleaf 의존성 설치하기
 
 ```xml
   
@@ -65,7 +65,7 @@ spring.jpa.show-sql=true
 </dependency>
 ```
 
-1. 빌드
+4. 빌드
 
 ```bash
 # 의존성 설치
@@ -90,7 +90,7 @@ spring.jpa.show-sql=true
 $2a$10$ugdhA7sE.6yweCjPFPNwWOJo/q3y/D1JkYkN6nosR2jHZqUnowXjC
 ```
 
-1. 데이터베이스에 테스트 용 사용자 계정 만들기
+2. 데이터베이스에 테스트 용 사용자 계정 만들기
 - mysql 터미널에 아래의 쿼리문을 실행한다.
 
 ```sql
@@ -113,7 +113,7 @@ SELECT * FROM user;
 http://localhost:8080
 ```
 
-1. 로그인 창에 ID와 비밀번호를 입력한다.
+2. 로그인 창에 ID와 비밀번호를 입력한다.
 
 > 아이디: testuser
 > 
