@@ -120,8 +120,8 @@ http://localhost:8080
 > 
 > 비밀번호: 1234
 > 
-1. `http://localhost:8080/home`으로 리다이렉트 되며 **환영합니다**라는 문구가 뜨면 성공
-2. `http://localhost:8080/login?error`로 리다이렉트 되며 밑에 빨간 글씨가 뜨면 실패
+3. `http://localhost:8080/home`으로 리다이렉트 되며 **환영합니다**라는 문구가 뜨면 성공
+4. `http://localhost:8080/login?error`로 리다이렉트 되며 밑에 빨간 글씨가 뜨면 실패
 
 ## 4. 개발자 도구로 확인
 
